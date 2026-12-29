@@ -1,3 +1,5 @@
+Agent7: read Agents7.md first.
+
 # AGENTS.md — docker_trixie
 
 ## What this is
