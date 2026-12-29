@@ -4,8 +4,22 @@
 docker debian trixie with all rust goodies
 
 Debian Trixie (`node:20-trixie`) with Rust (rustup), Poetry (pipx), the
-.NET SDK 10.0, proxychains4/redsocks, emacs-nox and the usual dev libraries
+.NET SDK 10.0, OpenJDK 21, the Android SDK 35 and 36 (`/opt/android-sdk`), proxychains4/redsocks, emacs-nox and the usual dev libraries
 (cmake, boost, openssl, sqlite, python3/ruby dev).
+
+## What is in it
+
+| For | Packages |
+|-----|----------|
+| Languages | Node 20, Rust, Python 3 (pip, venv, Poetry), .NET 10, Java 21, PHP 8.4 (Composer), Go 1.24, Elixir 1.18 |
+| Android | SDK platforms 35 and 36, build-tools 35.0.0 and 36.0.0, platform-tools |
+| C and C++ | gcc, clang, lld, musl, cmake, ninja, meson, autotools, ccache, protobuf |
+| Deploy | ssh, sshpass, rsync, lftp, netcat, ping, dig |
+| Databases | clients for PostgreSQL, MariaDB, SQLite, Redis and SQL Server (FreeTDS), with the dev libraries |
+| Files and images | zip, 7z, zstd, jq, yq, ImageMagick, webp, poppler, ghostscript, rsvg |
+| Libraries | LDAP, Kerberos, ICU, XML, cairo, pango, vips, GTK 3, GLFW, OpenGL |
+
+Not in it, because of the size: browsers for UI tests, ffmpeg, the Android NDK and emulator.
 
 ## Usage
 
